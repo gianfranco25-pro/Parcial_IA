@@ -1,0 +1,75 @@
+# ============================================
+# Clothing AI Classifier - Requirements
+# ============================================
+# Dependencias para el modelo de clasificación
+
+# Core ML/DL
+tensorflow==2.15.0
+keras==2.15.0
+numpy==1.24.3
+scipy==1.11.4
+
+# Data Processing & Augmentation
+Pillow==10.1.0
+opencv-python==4.8.1.78
+scikit-image==0.22.0
+albumentations==1.3.1
+
+# Visualization & Analysis
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Metrics & Evaluation
+scikit-learn==1.3.2
+pandas==2.1.4
+
+# Model Serving & Deployment
+flask==3.0.0
+flask-cors==4.0.0
+gunicorn==21.2.0
+
+# Image Processing
+imutils==0.5.4
+
+# Jupyter Notebooks
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+ipywidgets==8.1.1
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+tqdm==4.66.1
+colorama==0.4.6
+
+# Database (for backend integration)
+mysql-connector-python==8.2.0
+pymysql==1.1.0
+sqlalchemy==2.0.23
+
+# Authentication & Security (for backend)
+pyjwt==2.8.0
+bcrypt==4.1.2
+cryptography==41.0.7
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code Quality
+black==23.12.1
+flake8==6.1.0
+pylint==3.0.3
+
+# Optional: GPU acceleration
+# tensorflow-gpu==2.15.0  # Si tienes GPU NVIDIA con CUDA
+
+# Optional: Model conversion
+# tf2onnx==1.15.1  # Para exportar a ONNX
+# onnx==1.15.0
+# onnxruntime==1.16.3
+
+# Optional: Mixed precision training
+# nvidia-tensorrt  # Para optimización en GPU

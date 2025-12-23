@@ -1,0 +1,31 @@
+# Flask y extensiones
+Flask==3.0.0
+Flask-CORS==4.0.0
+Flask-JWT-Extended==4.5.3
+Flask-SQLAlchemy==3.1.1
+
+# Base de datos
+SQLAlchemy==2.0.23
+PyMySQL==1.1.0
+cryptography==41.0.7
+
+# Seguridad
+Werkzeug==3.0.1
+PyJWT==2.8.0
+bcrypt==4.1.2
+
+# IA y ML
+tensorflow==2.15.0
+numpy==1.24.3
+Pillow==10.1.0
+
+# Validación y utilidades
+email-validator==2.1.0
+python-dotenv==1.0.0
+
+# Testing (opcional)
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Producción
+gunicorn==21.2.0

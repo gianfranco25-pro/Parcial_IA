@@ -1,0 +1,45 @@
+﻿# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Datasets (no subir a GitHub)
+1_dataset/
+data/
+datasets/
+
+# Entrenamiento / logs (no subir)
+2_model/logs/
+**/tensorboard/
+*.csv
+*.json
+*.png
+*.npz
+
+# Modelos/pesos (evitar limites GitHub)
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Comprimidos
+*.zip
+
+# ML artifacts (no subir a GitHub)
+2_model/logs/
+2_model/trained_model/*.h5
+*.tfevents.*
+
